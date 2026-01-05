@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>We need access to your photo library to save and display your workout photos.</string>
+    <key>NSCameraUsageDescription</key>
+    <string>We need access to your camera to take workout photos.</string>
+    <key>UILaunchScreen</key>
+    <dict>
+        <key>UIColorName</key>
+        <string></string>
+        <key>UIImageName</key>
+        <string></string>
+    </dict>
+    <key>CFBundleDisplayName</key>
+    <string>SweatMates</string>
+    <key>CFBundleName</key>
+    <string>SweatMates</string>
+</dict>
+</plist>
